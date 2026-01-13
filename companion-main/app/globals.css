@@ -1,0 +1,20 @@
+/* stylelint-disable at-rule-no-unknown */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable at-rule-no-unknown */
+
+:root {
+  --bg-main: #F0F8FF;    /* soft serene white */
+  --text-main: #2E1A47;  /* deep plum */
+  --accent-blue: #87CEEB;
+  --accent-pink: #FFC1CC;
+  --accent-lavender: #E6E6FA;
+}
+
+/* Custom theme overrides */
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: "Inter", sans-serif;
+}
