@@ -187,7 +187,7 @@ const DashboardPage = () => {
           </p>
           <h1 className="text-3xl sm:text-4xl font-serif font-semibold text-textdark flex items-center gap-3">
             <Heart className="h-7 w-7 text-softbrown" />
-            <span>Welcome back, {displayName}</span>
+            <span>I love you, {displayName}</span>
           </h1>
           <p className="text-textdark/70 max-w-xl">
             Here’s a gentle snapshot of how you’ve been doing lately. Come back
